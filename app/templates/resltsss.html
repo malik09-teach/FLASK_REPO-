@@ -1,0 +1,6 @@
+<h1>Based on the marks you have: {{ score }}</h1>
+{% if score >= 50 %}
+    <h2>You have passed with marks of {{ score }} ({{ results }})</h2>
+{% else %}
+    <h2>You have failed with marks of {{ score }} ({{ results }})</h2>
+{% endif %}
