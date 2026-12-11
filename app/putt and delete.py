@@ -78,5 +78,12 @@ def delete_item(item_id):
     return jsonify({"message": "Item deleted", "item": item}), 200
 
 
+
+@app.route("/linker")
+
+def linker():
+    return ""
+
+
 if __name__ == "__main__":
     app.run(debug=True)
