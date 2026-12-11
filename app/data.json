@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Learn Flask routing",
+        "description": "Practice GET, POST, PUT, and DELETE endpoints"
+    },
+    {
+        "id": 2,
+        "name": "Connect data.json",
+        "description": "Load and save tasks using Python's json module"
+    },
+    {
+        "id": 3,
+        "name": "Test API responses",
+        "description": "Check status codes 200, 201, 400, and 404"
+    }
+]
